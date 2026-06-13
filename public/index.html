@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multiplayer Shooter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="gameContainer">
+    <!-- The main game canvas -->
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+    <!-- Health bar for the current player -->
+    <div id="healthBarContainer">
+      <div id="healthBarFill"></div>
+      <div id="healthBarText">100 / 100</div>
+    </div>
+
+    <!-- Scoreboard showing all players -->
+    <div id="scoreboard">
+      <h3>Scoreboard</h3>
+      <ul id="scoreList"></ul>
+    </div>
+
+    <!-- Message shown if the server is full -->
+    <div id="serverFullMessage" class="hidden">
+      Server is full (5/5 players). Please try again later.
+    </div>
+  </div>
+
+  <!-- Socket.io client library (served automatically by the socket.io server) -->
+  <script src="/socket.io/socket.io.js"></script>
+  <!-- Our game logic -->
+  <script src="game.js"></script>
+</body>
+</html>

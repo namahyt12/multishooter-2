@@ -1,0 +1,130 @@
+/* ===========================================
+   style.css
+   Basic styling for the game page
+   =========================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1a1a1a;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #ffffff;
+}
+
+#gameContainer {
+  position: relative;
+  width: 800px;
+  height: 600px;
+}
+
+/* The canvas itself */
+#gameCanvas {
+  background-color: #2c3e50;
+  border: 4px solid #444444;
+  display: block;
+  cursor: crosshair;
+}
+
+/* ----------------- HEALTH BAR ----------------- */
+#healthBarContainer {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 200px;
+  height: 24px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border: 2px solid #ffffff;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+#healthBarFill {
+  height: 100%;
+  width: 100%;
+  background-color: #2ecc71; /* green */
+  transition: width 0.15s ease-out, background-color 0.15s ease-out;
+}
+
+#healthBarText {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px #000000;
+}
+
+/* ----------------- SCOREBOARD ----------------- */
+#scoreboard {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 160px;
+  background-color: rgba(0, 0, 0, 0.6);
+  border: 2px solid #ffffff;
+  border-radius: 4px;
+  padding: 8px;
+}
+
+#scoreboard h3 {
+  font-size: 14px;
+  margin-bottom: 6px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+#scoreList {
+  list-style: none;
+  font-size: 13px;
+}
+
+#scoreList li {
+  display: flex;
+  justify-content: space-between;
+  padding: 2px 4px;
+  border-radius: 2px;
+  margin-bottom: 2px;
+}
+
+/* Small colored square shown next to each player's name */
+.scoreColorBox {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 2px;
+  vertical-align: middle;
+}
+
+/* ----------------- SERVER FULL MESSAGE ----------------- */
+#serverFullMessage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(231, 76, 60, 0.9);
+  border: 2px solid #ffffff;
+  border-radius: 6px;
+  padding: 16px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
